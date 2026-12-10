@@ -1,0 +1,12 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "devices": {
+      "$deviceId": {
+        ".read": false,
+        ".write": "auth != null && auth.uid === 'od6LbhkTzef332iH72sPgcpE8PU2'"
+      }
+    }
+  }
+}
